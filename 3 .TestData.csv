@@ -1,0 +1,17 @@
+3.Test data
+Data ID	Name	Email	Password	Confirm Password	Scenario
+TD001	Jenoba Kumar	jenoba01@test.com	Test@987654321	Test@987654321	Valid user
+TD002	Anitha Raj	anitha01@test.com	Raj@123	Raj@123	Valid user
+TD003	Rahul Kumar	jenoba01@test.com	Rahul@5678	Rahul@5678	Duplicate email
+
+TD004	Priya Kumar	priya.com	Priya@12345678	Priya@12345678	Invalid email
+TD005	Divya Kumar	divya@test	Divya@2134	Divya@2134	Invalid email
+TD006	Nobamiyo	noba02@test.com	noba@0987	noba@3459	Password mismatch
+TD007	David Kumar	david@test.com	david	david	Weak password
+TD008	Lead User	lead03@test.com	905436578	905436578	Password without letters
+TD009	Jénoba K	jenoba7@test.com	Jenoba@12345	Jenoba@12345	Unicode characters
+TD010	" 
+Jenoba
+ "	" 
+jenoba04@test.com
+"	jeno@0987	jeno@0987	Leading space
