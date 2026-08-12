@@ -1,0 +1,1 @@
+# Jenoba.K_QAAuthenticationAssignment
